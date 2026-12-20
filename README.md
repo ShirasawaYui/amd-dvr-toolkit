@@ -1,5 +1,6 @@
 # AMD DVR Toolkit
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 > Fix toolkit for the AMD Adrenalin "record button does nothing" bug (DVR scene-conversion silent failure).
 > AMD 桌面录制/即时重放「点击无反应」的根因分析与修复工具包。
 
@@ -221,4 +222,4 @@ Failed to send scene conversion to CN
 
 ## License
 
-MIT
+[MITNC-1.0](LICENSE) —— MIT + NO CLAUDE License：对所有人宽松，唯独排除 Anthropic, PBC 及其 Claude 系产品与管线。
